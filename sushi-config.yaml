@@ -21,7 +21,7 @@ dependencies:
   ch.fhir.ig.ch-core:
     id: chcore
     uri: http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core
-    version: 7.0.0-ballot
+    version: current
 
 pages:
   index.md:
