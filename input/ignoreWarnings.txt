@@ -8,3 +8,7 @@ The Implementation Guide contains no explicitly linked examples for this profile
 # so these codes cannot be validated there.
 A definition for CodeSystem 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' version '2024' could not be found, so the code cannot be validated. Valid versions: [2025, 2026]
 Unable to check whether the code is in the value set '' because the code system http://fhir.de/CodeSystem/bfarm/icd-10-gm|2024 was not found
+
+# The base template sets the IG parameter path-image-source, which the tools IG 1.3.0 does not define yet; to be ignored until a newer tools IG is released, see https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.203.2E0.2E7.3A.20new.20build.20error/with/644056903
+The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet'%
