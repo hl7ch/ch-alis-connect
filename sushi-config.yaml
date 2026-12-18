@@ -6,10 +6,10 @@ title: CH ALIS Connect (R4)
 status: active
 experimental: false
 date: 2026-12-18
-version: 1.0.0
+version: 1.0.1-ci-build
 fhirVersion: 4.0.1
 copyrightYear: 2025+
-releaseLabel: trial-use # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 publisher:
   name: ALIS-Connect
   url: https://www.alis-connect.ch/
@@ -21,7 +21,7 @@ dependencies:
   ch.fhir.ig.ch-core:
     id: chcore
     uri: http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core
-    version: 7.0.0
+    version: current
 
 pages:
   index.md:

@@ -12,7 +12,11 @@ This Implementation Guide is provided to define a Mapping between the HL7 FHIR<s
 
 HL7 FHIR provides a dedicated set of [financial and administrative resources](https://www.hl7.org/fhir/financial-module.html) for representing billing and accounting information, such as `Account`, `Invoice`, `Claim` and `ChargeItem`. Among these, the `ChargeItem` resource fits closest to the information contained in a service within an ALIS Visit: it describes a single billable item — the service that was performed, the products and codes involved, the quantity and the context (patient, encounter and performer) — and is intended to be aggregated for subsequent billing. For this reason the mapping in this guide centers on `ChargeItem`, where each ALIS service of a Visit is represented as one `ChargeItem`, transmitted together within a single transaction Bundle (see [Mapping](mapping.html)).
 
+<div markdown="1" class="stu-note">
+
 [Changelog](changelog.html) with significant changes, open and closed issues.
+
+</div>
 
 **Download**: You can download this implementation guide in npm format from [here](../package.tgz).
 
