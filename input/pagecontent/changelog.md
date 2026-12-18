@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
-### DSTU 1 (2026-12-17)
+### DSTU 1 (2026-12-18)
 
 Resolution of the comments from the informative ballot 1.0.0-ballot, see [ballot overview](https://github.com/hl7ch/ch-alis-connect/blob/main/ballots/1.0.0-ballot.md).
 
